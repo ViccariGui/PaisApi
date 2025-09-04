@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta Países - REST Countries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Consulta de Países 🌍</h1>
+
+  <div>
+    <input type="text" id="countryInput" placeholder="Digite o nome do país">
+    <button onclick="buscarPais()">Buscar País</button>
+  </div>
+
+  <div>
+    <select id="continentSelect">
+      <option value="">Selecione um continente</option>
+      <option value="africa">África</option>
+      <option value="americas">América</option>
+      <option value="asia">Ásia</option>
+      <option value="europe">Europa</option>
+      <option value="oceania">Oceania</option>
+    </select>
+    <button onclick="buscarContinente()">Buscar Continente</button>
+  </div>
+
+  <div id="result" class="result"></div>
+  <div id="countriesList" class="countries-list"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
